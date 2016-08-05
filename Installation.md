@@ -25,10 +25,13 @@
 
 ## pip packages installation
 * Unix (linux / mac)
+
    ```bash
    pip install -r requirements.txt
    ```
+
 * Windows
+
    ```bash
    pip2 install -r requirements.txt
    ```
