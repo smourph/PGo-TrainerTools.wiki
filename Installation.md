@@ -16,7 +16,7 @@
   brew update && brew install --devel protobuf
   ```
 
-* Windows: Download protobuf 3.0: here and unzip bin/protoc.exe into a folder in your PATH.
+* Windows: Download protobuf 3.0 [here](https://github.com/google/protobuf/releases/download/v3.0.0/protoc-3.0.0-win32.zip) and unzip bin/protoc.exe into a folder in your PATH.
 * Linux:
 
   ```bash
