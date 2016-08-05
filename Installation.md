@@ -2,7 +2,7 @@
 
 ## Required tools
 * [Python 2.7.x](http://docs.python-guide.org/en/latest/starting/installation/)
-* [pip](https://pip.pypa.io/en/stable/installing/)
+* [pip](https://pip.pypa.io/en/stable/installing/) (see below to install packages)
 * protobuf (OS dependent, see below) ([protobuf github](https://github.com/google/protobuf))
 
 ## Recommanded tools
@@ -22,3 +22,13 @@
   ```bash
   apt-get install python-protobuf
   ```
+
+## pip packages installation
+* Unix (linux / mac)
+   ```bash
+   pip install -r requirements.txt
+   ```
+* Windows
+   ```bash
+   pip2 install -r requirements.txt
+   ```
