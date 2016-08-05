@@ -10,7 +10,7 @@
 * [virtualenv](https://virtualenv.pypa.io/en/stable/installation/)
 
 ## Protobuf 3 installation
-* OS X:
+* Mac OS X:
 
   ```bash
   brew update && brew install --devel protobuf
@@ -24,7 +24,7 @@
   ```
 
 ## pip packages installation
-* Unix (linux / mac)
+* Unix (Linux / Mac OS X)
 
    ```bash
    pip install -r requirements.txt
