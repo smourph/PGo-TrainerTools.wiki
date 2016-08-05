@@ -11,11 +11,14 @@
 
 ## Protobuf 3 installation
 * OS X:
+
   ```bash
   brew update && brew install --devel protobuf
   ```
+
 * Windows: Download protobuf 3.0: here and unzip bin/protoc.exe into a folder in your PATH.
 * Linux:
+
   ```bash
   apt-get install python-protobuf
   ```
